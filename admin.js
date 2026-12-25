@@ -1,4 +1,3 @@
-
 import express from 'express';
 import { randomUUID } from 'crypto';
 import { db } from './db.js';
@@ -213,7 +212,7 @@ export function startAdmin(getSock) {
   const token = req => /(?:^|; )session=([^;]+)/.exec(req.headers.cookie || '')?.[1];
   app.get('/login', (req, res) => res.send(loginPage(req.query.error)));
   app.post('/login', (req, res) => {
-    if (!process.env.ADMIN_PASSWORD || String(req.body.password || '').toLowerCase() !== process.env.ADMIN_PASSWORD.toLowerCase())
+    if (!process.env.ADMIN_PASSWORD || String(req.body.password || '') !== process.env.ADMIN_PASSWORD)
       return res.redirect('/login?error=1');
     const id = randomUUID();
     sessions.add(id);

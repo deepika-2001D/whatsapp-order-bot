@@ -4,8 +4,6 @@ import qrcode from 'qrcode-terminal';
 import { handle } from './bot.js';
 import { startAdmin } from './admin.js';
 
-// load .env, so plain "npm start" works
-try { process.loadEnvFile(); } catch (e) { console.log('.env not loaded:', e.message); }
 
 const queues = new Map(); // one message at a time per customer
 let liveSock = null;      // set only while WhatsApp is connected
