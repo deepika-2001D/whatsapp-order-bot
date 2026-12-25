@@ -1,0 +1,7 @@
+node_modules/
+.env
+auth/
+serviceAccountKey.json
+*serviceAccount*.json
+*firebase-adminsdk*.json
+bot.backup.js
