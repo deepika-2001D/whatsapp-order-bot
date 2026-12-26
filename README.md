@@ -18,4 +18,6 @@ A Firestore transaction claims each SMS before sending it, so the same SMS is no
 A failed delivery SMS can be retried by sending "Out for delivery" again. A failed confirmation SMS has no retry button.
 
 ## Limitation
-Twilio trial SMS uses preset template text, so it does not show the real order ID.
+Twilio trial SMS uses preset template text, so it does not show the real order ID.cd C:\project\shop-order-bot
+git add .
+git status

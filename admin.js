@@ -30,7 +30,7 @@ const actions = o => {
       <input name="text" maxlength="500" required placeholder="Type your own message"><button class="done-btn">Send</button></form>`;
 };
 
-const PRODUCTS = ['Rich Dad Poor Dad', 'The Pursuit of Happyness', 'The 3 Mistakes of My Life', 'The Psychology of Money', 'Atomic Habits'];
+const PRODUCTS = ['Rich Dad Poor Dad', 'The Pursuit of Happiness', 'The 3 Mistakes of My Life', 'The Psychology of Money', 'Atomic Habits'];
 const COLORS = ['#9a3412', '#be185d', '#047857', '#d97706', '#0369a1'];
 const money = n => '₹' + n.toLocaleString('en-IN');
 const total = list => list.reduce((sum, o) => sum + (o.total || 0), 0);
